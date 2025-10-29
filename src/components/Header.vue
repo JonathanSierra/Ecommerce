@@ -1,6 +1,22 @@
 <template>
     <div class="Header">
-        <h1><span>Header</span></h1>
+        <div class="headerSections">
+            <div class="headerSection1">
+                <img src="" alt="Logo">
+                <span>Ecommerce</span>
+            </div>
+            <div class="headerSection2">
+                <div class="input-wrapper">
+                    <img src="../assets/icon_search.svg" class="search-icon-1" alt="Buscar">
+                    <input type="text" class="text-input-4" placeholder="Buscar...">
+                </div>
+            </div>
+            <div class="headerSection3">
+                <div class="sectionContainer"><img src="../assets/favorite.svg" alt=""></div>
+                <div class="sectionContainer"><img src="../assets/person.svg" alt=""><span>Login</span></div>
+                <div class="sectionContainer"><img src="../assets/shopping_cart.svg" alt=""></div>
+            </div>
+        </div>
         <nav class="categories-container">
             <ul class="categories">
                 <li class="categorie"><a href=""><span>Productos1</span></a></li>
@@ -20,20 +36,125 @@
     display: flex;
     flex-direction: column;
     width: 100%;
-    height: 12.5dvh;
-    background-color: #ebbe2c;
+    height: 9rem;
+    background-color: #ffffff;
+    border-bottom: #EBEBEB solid 2px;
+    padding: 0;
 }
 
 .Header h1 {
-    margin: 0;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
     padding: 1rem 0;
     text-align: center;
     font-size: 2rem;
 }
 
+.headerSections {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 1rem 0 1rem;
+    height: 4rem;
+    flex: 1;
+}
+
+.headerSection1,
+.headerSection2,
+.headerSection3 {
+    display: flex;
+}
+
+.headerSection1 {
+    align-self: center;
+    margin: 0 0 0 1rem;
+    gap: 1rem;
+}
+
+.headerSection1 span{
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.input-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.text-input-4 {
+    width: 612px;
+    height: 42px;
+    padding: 0 8px 0 42px;
+    /* espacio a la izquierda para el ícono */
+    background: #FFFFFF;
+    border: 2px solid #C0C0C0;
+    border-radius: 21px;
+    color: #444444;
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: left;
+}
+
+.text-input-4::placeholder {
+    color: #808080;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.search-icon-1 {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 26px;
+    height: 26px;
+    fill: #444444;
+    pointer-events: none;
+    /* para que no bloquee clics en el input */
+}
+
+.headerSection2 input {
+    width: 650px;
+    height: 45px;
+    padding: 0px 8px 0px 42px;
+    background: #FFFFFF;
+    border: 2px solid #C0C0C0;
+    border-radius: 21px;
+    color: #C0C0C0;
+    font-family: "Source Sans 3";
+    font-weight: 400;
+    font-size: 16px;
+    text-align: left;
+}
+
+.headerSection3 {
+    height: 3rem;
+    margin: 0 1rem 0 0;
+    gap: 1rem;
+    justify-content: space-between;
+    width: 12rem;
+}
+
+.sectionContainer {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.sectionContainer img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.sectionContainer span {
+    font-weight: bold;
+}
+
 .categories-container {
     width: 100%;
-    background-color: #a88921;
 }
 
 .categories {
@@ -46,10 +167,15 @@
 }
 
 .categorie {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     cursor: pointer;
     display: flex;
     align-items: center;
+    margin: 1rem;
+}
+
+.categorie span {
+    font-weight: bold;
 }
 
 .categorie a {
@@ -58,7 +184,7 @@
     transition: color 0.3s ease;
 }
 
-.categorie a:hover {
-    color: #ffffff;
+.categorie:hover {
+    text-decoration: underline;
 }
 </style>
