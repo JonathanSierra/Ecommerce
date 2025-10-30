@@ -6,7 +6,7 @@
                 <span>Ecommerce</span>
             </div>
             <div class="headerSection2">
-                <div class="input-wrapper">
+                <div class="inputWrapper">
                     <img src="../assets/icon_search.svg" class="search-icon-1" alt="Buscar">
                     <input type="text" class="text-input-4" placeholder="Buscar...">
                 </div>
@@ -18,10 +18,17 @@
             </div>
         </div>
         <nav class="categories-container">
-            <ul class="categories">
-                <li class="categorie"><a href=""><span>Productos1</span></a></li>
-                <li class="categorie"><a href=""><span>Productos2</span></a></li>
-                <li class="categorie"><a href=""><span>Productos3</span></a></li>
+            <ul class="categories1">
+                <li class="categorie"><a href=""><span>Products</span></a></li>
+                <li class="categorie"><a href=""><span>SALE</span></a></li>
+                <li class="categorie"><a href=""><span>Inspiration</span></a></li>
+                <li class="categorie"><a href=""><span>Brands</span></a></li>
+                <li class="categorie"><a href=""><span>Outlet</span></a></li>
+            </ul>
+            <ul class="categories2">
+                <li class="categorie"><a href=""><span>Shipping</span></a></li>
+                <li class="categorie"><a href=""><span>Returns and Warranty</span></a></li>
+                <li class="categorie"><a href=""><span>Contact</span></a></li>
             </ul>
         </nav>
     </div>
@@ -36,6 +43,7 @@
     display: flex;
     flex-direction: column;
     width: 100%;
+    gap: 0.5rem;
     height: 9rem;
     background-color: #ffffff;
     border-bottom: #EBEBEB solid 2px;
@@ -69,16 +77,16 @@
 
 .headerSection1 {
     align-self: center;
-    margin: 0 0 0 1rem;
+    margin: 0 0 0 4rem;
     gap: 1rem;
 }
 
-.headerSection1 span{
+.headerSection1 span {
     font-weight: bold;
     font-size: 1.5rem;
 }
 
-.input-wrapper {
+.inputWrapper {
     position: relative;
     display: inline-block;
 }
@@ -154,10 +162,12 @@
 }
 
 .categories-container {
+    display: flex;
+    justify-content: space-around;
     width: 100%;
 }
 
-.categories {
+.categories1 {
     display: flex;
     justify-content: center;
     list-style: none;
@@ -166,8 +176,17 @@
     gap: 2rem;
 }
 
+.categories2 {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0 5rem;
+    gap: 2rem;
+}
+
 .categorie {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
     cursor: pointer;
     display: flex;
     align-items: center;
