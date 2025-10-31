@@ -6,10 +6,8 @@ import Footer from '@/components/Footer.vue';
 <template>
   <div id="app">
     <Header />
-    <main class="routerView">
-      <router-view />
-    </main>
-    <Footer />
+      <router-view class="routerView"/>
+    <Footer class="footer" />
   </div>
 </template>
 

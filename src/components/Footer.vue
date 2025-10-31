@@ -15,6 +15,6 @@ export default {
     align-items: center;
     width: 100%;
     height: 12.5dvh;
-    background-color: #b8941f;
+    background-color: #ffffff;
     }
 </style>
